@@ -1,5 +1,7 @@
 # Checkout Kit
 
+**Live demo:** https://checkout-kit-puce.vercel.app
+
 A demo store checkout built with **React 18 + TypeScript (strict)**. It walks a customer from a product list
 through cart, promo codes, delivery address and time slot, order review and a **Razorpay test-mode** payment,
 with a small documented component library, unit and end-to-end tests, and CI.
