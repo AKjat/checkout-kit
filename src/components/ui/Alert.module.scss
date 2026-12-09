@@ -1,0 +1,28 @@
+.alert {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  border-left: 4px solid;
+  font-size: 14px;
+}
+
+.title {
+  margin: 0 0 var(--space-1);
+  font-weight: 700;
+}
+
+.info {
+  background: var(--color-accent-soft);
+  border-color: var(--color-accent);
+}
+.success {
+  background: var(--color-success-soft);
+  border-color: var(--color-success);
+}
+.error {
+  background: var(--color-danger-soft);
+  border-color: var(--color-danger);
+}
+.warning {
+  background: var(--color-warning-soft);
+  border-color: #b7791f;
+}

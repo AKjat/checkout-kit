@@ -1,0 +1,46 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  max-width: 560px;
+  margin: 0 auto;
+  text-align: center;
+
+  > div {
+    width: 100%;
+  }
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  width: 64px !important;
+  height: 64px;
+  border-radius: 50%;
+  font-size: 32px;
+  color: #fff;
+  background: var(--color-success);
+}
+
+.facts {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0;
+  text-align: left;
+
+  div {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--space-3);
+  }
+  dt {
+    color: var(--color-text-muted);
+  }
+  dd {
+    margin: 0;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+    text-align: right;
+  }
+}

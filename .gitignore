@@ -1,0 +1,14 @@
+node_modules
+dist
+storybook-static
+coverage
+playwright-report
+test-results
+blob-report
+*.log
+.DS_Store
+.env
+.env.local
+.env.*.local
+.vercel
+*.tsbuildinfo

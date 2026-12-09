@@ -1,0 +1,53 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.form {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+
+  // keep the button aligned with the input, not the label
+  > button {
+    margin-top: 25px;
+  }
+}
+
+.input {
+  flex: 1;
+}
+
+.applied {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+
+  > div {
+    width: 100%;
+  }
+}
+
+.codes {
+  font-size: 14px;
+  color: var(--color-text-muted);
+
+  summary {
+    cursor: pointer;
+    width: fit-content;
+    color: var(--color-accent);
+    font-weight: 600;
+  }
+
+  ul {
+    margin: var(--space-2) 0 0;
+    padding-left: var(--space-5);
+  }
+
+  code {
+    font-weight: 700;
+    color: var(--color-text);
+  }
+}
